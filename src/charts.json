@@ -54,7 +54,7 @@
    20442,
    27225,
    16877,
-   3180
+   6781
   ],
   "zpoh": [
    66.3,
@@ -82,12 +82,12 @@
    60.5,
    78.6,
    88.2,
-   61.4
+   63.4
   ],
   "partial": [
    "11/30 (partial)"
   ],
-  "last_output_day": "2026-11-30",
+  "last_output_day": "2026-12-01",
   "source": "Molding productivity sheet 19GPYaIiu1v15F9NOSCWfy32iLHAbOOHC6a2q2VG5_Xs, tab 'Daily Data' (live read)"
  },
  "totals": {
@@ -350,6 +350,6 @@
   ]
  ],
  "subcats_note": "",
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "note": "Page-2 chart data (same as PDF/Excel Charts tab). Not rendered by the TV app; TV layout is page 1 only."
 }
