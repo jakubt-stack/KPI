@@ -266,7 +266,7 @@
    13,
    19,
    8,
-   2,
+   3,
    1
   ],
   "shipping": [
@@ -315,7 +315,7 @@
   ],
   [
    "Pin / box retention",
-   4
+   5
   ],
   [
    "Fray / cut ends",
@@ -363,6 +363,6 @@
   ]
  ],
  "subcats_note": "1 pending review",
- "asOf": "2026-12-11",
+ "asOf": "2026-12-14",
  "note": "Page-2 chart data (same as PDF/Excel Charts tab). Not rendered by the TV app; TV layout is page 1 only."
 }

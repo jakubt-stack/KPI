@@ -1,7 +1,7 @@
 import React from 'react'
 
 const data = {
-  asOf: '2026-12-11',
+  asOf: '2026-12-14',
   safety: [
     { label: "TRIR", value: "6.1", note: "1 recordable" },
     { label: "Recordables", value: "1", note: "5 Nov finger injury" },
@@ -9,15 +9,15 @@ const data = {
     { label: "HiPo", value: "0", note: "YTD" },
   ],
   quality: [
-    { label: "Open complaints", value: "6", note: "none closed, none new" },
-    { label: "Oldest open", value: "132 d", sub: "AVG TTC 18.9 d" },
+    { label: "Open complaints", value: "7", note: "none closed, 1 new" },
+    { label: "Oldest open", value: "135 d", sub: "AVG TTC 18.9 d" },
     { label: "Scrap past week", value: "1.71%", note: "288 of 16,877 · YTD 2,652 · last log 25 Nov" },
     { label: "Avg daily audits", value: "12.2", note: "452 total · 2 failed" },
   ],
   delivery: [
-    { label: "Full ERP weeks", value: "5.0", note: "152,666 zippers on order" },
+    { label: "Full ERP weeks", value: "5.3", note: "160,341 zippers on order" },
     { label: "Molded backlog", value: "0.2 wk", note: "6,000 units" },
-    { label: "Coil backlog", value: "0.7 wk", note: "8,100 units" },
+    { label: "Coil backlog", value: "0.6 wk", note: "7,600 units" },
     { label: "Metal backlog", value: "0.0 wk", note: "350 units" },
   ],
   output: [
@@ -27,22 +27,22 @@ const data = {
     { label: "10-day actual", value: "4,256", note: "Stale: 12/08/26", stale: true },
   ],
   laminate: [
-    { label: "Backlog weeks", value: "6.8", note: "122,564 yd late" },
+    { label: "Backlog weeks", value: "7.0", note: "126,536 yd late" },
     { label: "10-day output", value: "3,314", note: "Stale: 12/08/26", stale: true },
-    { label: "Yards scheduled", value: "227,869", note: "Total 273,129" },
+    { label: "Yards scheduled", value: "203,282", note: "Total 259,113" },
     { label: "Day capacity", value: "3,600", note: "Yards" },
   ],
   raw: [
-    { label: "Open orders", value: "29" },
+    { label: "Open orders", value: "28" },
     { label: "Avg fulfillment", value: "27.0 d", note: "Order to ship · carried from 11/12 (not re-read)" },
     { label: "Past due orders", value: "1", note: "13 missing ship date" },
-    { label: "Past due %", value: "6%", note: "1 of 16 dated" },
+    { label: "Past due %", value: "7%", note: "1 of 15 dated" },
   ],
   cycleZip: [
-    { label: "Order → start", value: "73.2 d", note: "Rolling 3 mo" },
+    { label: "Order → start", value: "73.1 d", note: "Rolling 3 mo" },
     { label: "Start → complete", value: "17.7 d", note: "Rolling 3 mo" },
-    { label: "Start → ship", value: "23.4 d", note: "Rolling 3 mo" },
-    { label: "Complete → ship", value: "11.5 d", note: "Rolling 3 mo · On-time ship 67.1%" },
+    { label: "Start → ship", value: "23.5 d", note: "Rolling 3 mo" },
+    { label: "Complete → ship", value: "11.5 d", note: "Rolling 3 mo · On-time ship 67.4%" },
   ],
   cycleLam: [
     { label: "Order → ship", value: "70.8 d", note: "Rolling 3 mo" },
@@ -51,9 +51,9 @@ const data = {
     { label: "On-time ship %", value: "72.2%", note: "Rolling 3 mo · 13 of 18 by due date" },
   ],
   movers: {
-    better: "Laminate backlog 7.4 to 6.8 wk. Crossdock/Raw open 30 to 29.",
-    worse: "Zippers shown 144,281 to 152,666 (BC missing from Order Zip Data). Laminate on order 273,129 yd. Laminate at risk 48,407. Oldest complaint 132 d.",
-    notes: "BC gap: 6 BC orders (8,445) on schedule tabs not in Order Zip Data. Point Blank SO15240/31/32/33 possible duplicates. Possible: SO15188 vs S-ORD113366, SO15197/98 vs S-ORD112938/9. Laminate BC 0 + NS 273,129 yd. Crossdock BC 0 + NS 29. Laminate BC 0 + NS 273,129 yd. Crossdock BC 0 + NS 29.",
+    better: "Coil backlog 0.7 to 0.6 wk. Crossdock/Raw open 29 to 28.",
+    worse: "Zippers shown 152,666 to 160,341 (BC missing from Order Zip Data). Laminate backlog 7.0 wk. Open complaints 7, oldest 135 d.",
+    notes: "BC gap: 5 BC orders (7,945) on schedule tabs not in Order Zip Data. SO15254 NSA / SO15259 Calvin Allen likely BC re-entries. Point Blank SO15231/32/33/40 possible duplicates. Possible: SO15197/98 vs S-ORD112938/9. Laminate BC 0 + NS 259,113 yd. Crossdock BC 0 + NS 28.",
   },
 }
 
