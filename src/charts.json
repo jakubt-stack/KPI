@@ -58,7 +58,7 @@
    16877,
    19709,
    11898,
-   6763
+   9917
   ],
   "zpoh": [
    66.3,
@@ -88,12 +88,12 @@
    88.2,
    76.1,
    59.5,
-   68.3
+   67.0
   ],
   "partial": [
    "12/14 (partial)"
   ],
-  "last_output_day": "2026-12-16",
+  "last_output_day": "2026-12-17",
   "source": "Molding productivity sheet 19GPYaIiu1v15F9NOSCWfy32iLHAbOOHC6a2q2VG5_Xs, tab 'Daily Data' (live read)"
  },
  "totals": {
@@ -275,7 +275,7 @@
    13,
    19,
    8,
-   3,
+   4,
    1
   ],
   "shipping": [
@@ -324,7 +324,7 @@
   ],
   [
    "Pin / box retention",
-   5
+   6
   ],
   [
    "Fray / cut ends",
@@ -372,6 +372,6 @@
   ]
  ],
  "subcats_note": "1 pending review",
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "note": "Page-2 chart data (same as PDF/Excel Charts tab). Not rendered by the TV app; TV layout is page 1 only."
 }
