@@ -28,7 +28,7 @@
    "11/23",
    "11/30",
    "12/7",
-   "12/14 (partial)"
+   "12/14"
   ],
   "zippers": [
    2580,
@@ -58,7 +58,7 @@
    16877,
    19709,
    11898,
-   9917
+   13229
   ],
   "zpoh": [
    66.3,
@@ -88,12 +88,10 @@
    88.2,
    76.1,
    59.5,
-   67.0
+   68.9
   ],
-  "partial": [
-   "12/14 (partial)"
-  ],
-  "last_output_day": "2026-12-17",
+  "partial": [],
+  "last_output_day": "2026-12-18",
   "source": "Molding productivity sheet 19GPYaIiu1v15F9NOSCWfy32iLHAbOOHC6a2q2VG5_Xs, tab 'Daily Data' (live read)"
  },
  "totals": {
@@ -120,7 +118,8 @@
    "11/16",
    "11/23",
    "11/30",
-   "12/7"
+   "12/7",
+   "12/14"
   ],
   "open": [
    148,
@@ -145,7 +144,8 @@
    150,
    143,
    130,
-   115
+   115,
+   104
   ],
   "shipped": [
    73,
@@ -170,7 +170,8 @@
    58,
    23,
    57,
-   61
+   61,
+   68
   ],
   "new": [
    22,
@@ -195,7 +196,8 @@
    60,
    27,
    44,
-   48
+   48,
+   45
   ],
   "shipped_rev": [
    116174,
@@ -220,7 +222,8 @@
    89579,
    40617,
    136343,
-   110101
+   110101,
+   193589
   ],
   "new_rev": [
    null,
@@ -245,9 +248,10 @@
    455039,
    90046,
    179575,
-   231003
+   231003,
+   127995
   ],
-  "rev_source": "Schedule sheet 1YQLxtTQc738DQOUknT827XJTRdYOEmHZZ4YJpDj7XQ0, tab Totals, block A27:AA40 read through AA; weeks B27:X27 (23 filled); row 38 'Shipped revenue', row 40 'New orders revenue' (blank before first filled)"
+  "rev_source": "Schedule sheet 1YQLxtTQc738DQOUknT827XJTRdYOEmHZZ4YJpDj7XQ0, tab Totals, block A27:AA40 read through AA; weeks B27:Y27 (24 filled); row 38 'Shipped revenue', row 40 'New orders revenue' (blank before first filled)"
  },
  "complaints": {
   "months": [
@@ -372,6 +376,6 @@
   ]
  ],
  "subcats_note": "1 pending review",
- "asOf": "2026-12-18",
+ "asOf": "2026-12-21",
  "note": "Page-2 chart data (same as PDF/Excel Charts tab). Not rendered by the TV app; TV layout is page 1 only."
 }
