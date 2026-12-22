@@ -1,7 +1,7 @@
 import React from 'react'
 
 const data = {
-  asOf: '2026-12-21',
+  asOf: '2026-12-22',
   safety: [
     { label: "TRIR", value: "6.1", note: "1 recordable" },
     { label: "Recordables", value: "1", note: "5 Nov finger injury" },
@@ -9,51 +9,51 @@ const data = {
     { label: "HiPo", value: "0", note: "YTD" },
   ],
   quality: [
-    { label: "Open complaints", value: "8", note: "none closed, none new" },
-    { label: "Oldest open", value: "142 d", sub: "AVG TTC 18.9 d" },
+    { label: "Open complaints", value: "9", note: "none closed, 1 new" },
+    { label: "Oldest open", value: "143 d", sub: "AVG TTC 18.9 d" },
     { label: "Scrap past week", value: "1.71%", note: "288 of 16,877 · YTD 2,652 · last log 25 Nov" },
     { label: "Avg daily audits", value: "12.2", note: "452 total · 2 failed" },
   ],
   delivery: [
-    { label: "Full ERP weeks", value: "6.2", note: "187,847 zippers on order" },
-    { label: "Molded backlog", value: "0.2 wk", note: "5,200 units" },
+    { label: "Full ERP weeks", value: "6.6", note: "199,787 zippers on order" },
+    { label: "Molded backlog", value: "0.6 wk", note: "16,300 units" },
     { label: "Coil backlog", value: "0.3 wk", note: "3,568 units" },
-    { label: "Metal backlog", value: "0.1 wk", note: "1,078 units" },
+    { label: "Metal backlog", value: "0.1 wk", note: "978 units" },
   ],
   output: [
-    { label: "Overall ZPOH", value: "64.1", note: "10-day" },
-    { label: "Molded ZPOH", value: "66.2", note: "Target 90" },
-    { label: "Metal/Coil ZPOH", value: "59.0", note: "Target 125" },
-    { label: "10-day actual", value: "2,513", note: "All / day · 41% of 6,075 · target 7,725" },
+    { label: "Overall ZPOH", value: "64.2", note: "10-day" },
+    { label: "Molded ZPOH", value: "66.4", note: "Target 90" },
+    { label: "Metal/Coil ZPOH", value: "58.6", note: "Target 125" },
+    { label: "10-day actual", value: "2,567", note: "All / day · 42% of 6,075 · target 7,725" },
   ],
   laminate: [
     { label: "Backlog weeks", value: "6.6", note: "119,090 yd late" },
-    { label: "10-day output", value: "2,934", note: "10-day avg" },
-    { label: "Yards scheduled", value: "201,157", note: "Total 216,884" },
+    { label: "10-day output", value: "2,563", note: "10-day avg" },
+    { label: "Yards scheduled", value: "201,157", note: "Total 247,382" },
     { label: "Day capacity", value: "3,600", note: "Yards" },
   ],
   raw: [
-    { label: "Open orders", value: "26" },
+    { label: "Open orders", value: "27" },
     { label: "Avg fulfillment", value: "27.0 d", note: "Order to ship · carried from 11/12 (not re-read)" },
-    { label: "Past due orders", value: "1", note: "12 missing ship date" },
+    { label: "Past due orders", value: "1", note: "13 missing ship date" },
     { label: "Past due %", value: "7%", note: "1 of 14 dated" },
   ],
   cycleZip: [
-    { label: "Order → start", value: "71.3 d", note: "Rolling 3 mo" },
-    { label: "Start → complete", value: "17.7 d", note: "Rolling 3 mo" },
+    { label: "Order → start", value: "71.2 d", note: "Rolling 3 mo" },
+    { label: "Start → complete", value: "17.8 d", note: "Rolling 3 mo" },
     { label: "Start → ship", value: "24.1 d", note: "Rolling 3 mo" },
-    { label: "Complete → ship", value: "11.9 d", note: "Rolling 3 mo · On-time ship 68.9%" },
+    { label: "Complete → ship", value: "11.9 d", note: "Rolling 3 mo · On-time ship 68.8%" },
   ],
   cycleLam: [
     { label: "Order → ship", value: "70.8 d", note: "Rolling 3 mo" },
     { label: "Due → ship", value: "-27.0 d", note: "Rolling 3 mo · Early vs due" },
-    { label: "Yards at risk", value: "13,080", note: "Over lead time" },
+    { label: "Yards at risk", value: "15,805", note: "Over lead time" },
     { label: "On-time ship %", value: "72.2%", note: "Rolling 3 mo · 13 of 18 by due date" },
   ],
   movers: {
-    better: "Crossdock past due 15% to 7%; yards at risk 14,715 to 13,080.",
-    worse: "ZPOH 66.3 to 64.1; 10-day 2,653 to 2,513/day; laminate 10-day 2,934 yd/day; crossdock open 24 to 26. Production to 12/18: ZPOH 64.1, 10-day 2,513/day.",
-    notes: "BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Possible: SO15197/98 vs S-ORD112938/9; S-ORD110001 vs SO15258. Laminate BC 0 + NS 216,884 yd. Crossdock BC 0 + NS 26.",
+    better: "10-day actual 2,513 to 2,567/day; ZPOH 64.1 to 64.2.",
+    worse: "Molded past due 5,200 to 16,300; crossdock open 26 to 27; open complaints 8 to 9; laminate 10-day 2,563 yd/day. Production to 12/21: ZPOH 64.2, 10-day 2,567/day.",
+    notes: "BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Possible: SO15197/98 vs S-ORD112938/9. Samples not counted: SO15315. Laminate BC 0 + NS 247,382 yd. Crossdock BC 0 + NS 27.",
   },
 }
 
