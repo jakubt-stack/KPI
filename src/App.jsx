@@ -1,7 +1,7 @@
 import React from 'react'
 
 const data = {
-  asOf: '2026-12-23',
+  asOf: '2026-12-24',
   safety: [
     { label: "TRIR", value: "6.1", note: "1 recordable" },
     { label: "Recordables", value: "1", note: "5 Nov finger injury" },
@@ -10,13 +10,13 @@ const data = {
   ],
   quality: [
     { label: "Open complaints", value: "9", note: "none closed, none new" },
-    { label: "Oldest open", value: "144 d", sub: "AVG TTC 18.9 d" },
+    { label: "Oldest open", value: "145 d", sub: "AVG TTC 18.9 d" },
     { label: "Scrap past week", value: "1.71%", note: "288 of 16,877 · YTD 2,652 · last log 25 Nov" },
     { label: "Avg daily audits", value: "12.2", note: "452 total · 2 failed" },
   ],
   delivery: [
-    { label: "Full ERP weeks", value: "6.6", note: "199,270 zippers on order" },
-    { label: "Molded backlog", value: "0.6 wk", note: "17,100 units" },
+    { label: "Full ERP weeks", value: "6.5", note: "198,602 zippers on order" },
+    { label: "Molded backlog", value: "0.0 wk", note: "600 units" },
     { label: "Coil backlog", value: "0.3 wk", note: "3,568 units" },
     { label: "Metal backlog", value: "0.1 wk", note: "978 units" },
   ],
@@ -27,22 +27,22 @@ const data = {
     { label: "10-day actual", value: "2,567", note: "Stale: 12/21/26", stale: true },
   ],
   laminate: [
-    { label: "Backlog weeks", value: "6.4", note: "116,024 yd late" },
+    { label: "Backlog weeks", value: "6.8", note: "125,289 yd late" },
     { label: "10-day output", value: "2,563", note: "Stale: 12/21/26", stale: true },
-    { label: "Yards scheduled", value: "198,091", note: "Total 247,382" },
+    { label: "Yards scheduled", value: "198,091", note: "Total 248,696" },
     { label: "Day capacity", value: "3,600", note: "Yards" },
   ],
   raw: [
-    { label: "Open orders", value: "31" },
+    { label: "Open orders", value: "34" },
     { label: "Avg fulfillment", value: "27.0 d", note: "Order to ship · carried from 11/12 (not re-read)" },
-    { label: "Past due orders", value: "1", note: "17 missing ship date" },
-    { label: "Past due %", value: "7%", note: "1 of 14 dated" },
+    { label: "Past due orders", value: "1", note: "18 missing ship date" },
+    { label: "Past due %", value: "6%", note: "1 of 16 dated" },
   ],
   cycleZip: [
-    { label: "Order → start", value: "70.7 d", note: "Rolling 3 mo" },
+    { label: "Order → start", value: "70.3 d", note: "Rolling 3 mo" },
     { label: "Start → complete", value: "17.9 d", note: "Rolling 3 mo" },
-    { label: "Start → ship", value: "24.2 d", note: "Rolling 3 mo" },
-    { label: "Complete → ship", value: "12.0 d", note: "Rolling 3 mo · On-time ship 69.1%" },
+    { label: "Start → ship", value: "24.3 d", note: "Rolling 3 mo" },
+    { label: "Complete → ship", value: "12.0 d", note: "Rolling 3 mo · On-time ship 70.0%" },
   ],
   cycleLam: [
     { label: "Order → ship", value: "70.8 d", note: "Rolling 3 mo" },
@@ -51,9 +51,9 @@ const data = {
     { label: "On-time ship %", value: "72.2%", note: "Rolling 3 mo · 13 of 18 by due date" },
   ],
   movers: {
-    better: "Laminate backlog 6.6 to 6.4 wk; yards scheduled 201,157 to 198,091.",
-    worse: "Crossdock open 27 to 31; molded past due 16,300 to 17,100; production log ends 21 Dec (Stale: 12/21/26).",
-    notes: "BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Possible: SO15197/98 vs S-ORD112938/9. Samples not counted: SO15315, SO15323, SO15324, SO15332. Laminate BC 0 + NS 247,382 yd. Crossdock BC 0 + NS 31.",
+    better: "Molded past due 17,100 to 600 (orders now scheduled); zipper on-time 69.1% to 70.0%.",
+    worse: "Lam backlog 6.4 to 6.8 wk (past due 116,024 to 125,289 yd); crossdock open 31 to 34; production log ends 21 Dec (Stale: 12/21/26).",
+    notes: "BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Possible: SO15197/98 vs S-ORD112938/9. Samples not counted: SO15323, SO15324, SO15332, SO15333. Laminate BC 0 + NS 248,696 yd. Crossdock BC 0 + NS 34.",
   },
 }
 
