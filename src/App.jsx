@@ -1,7 +1,7 @@
 import React from 'react'
 
 const data = {
-  asOf: '2026-12-24',
+  asOf: '2026-12-25',
   safety: [
     { label: "TRIR", value: "6.1", note: "1 recordable" },
     { label: "Recordables", value: "1", note: "5 Nov finger injury" },
@@ -10,7 +10,7 @@ const data = {
   ],
   quality: [
     { label: "Open complaints", value: "9", note: "none closed, none new" },
-    { label: "Oldest open", value: "145 d", sub: "AVG TTC 18.9 d" },
+    { label: "Oldest open", value: "146 d", sub: "AVG TTC 18.9 d" },
     { label: "Scrap past week", value: "1.71%", note: "288 of 16,877 · YTD 2,652 · last log 25 Nov" },
     { label: "Avg daily audits", value: "12.2", note: "452 total · 2 failed" },
   ],
@@ -39,21 +39,21 @@ const data = {
     { label: "Past due %", value: "6%", note: "1 of 16 dated" },
   ],
   cycleZip: [
-    { label: "Order → start", value: "70.3 d", note: "Rolling 3 mo" },
+    { label: "Order → start", value: "70.0 d", note: "Rolling 3 mo" },
     { label: "Start → complete", value: "17.9 d", note: "Rolling 3 mo" },
     { label: "Start → ship", value: "24.3 d", note: "Rolling 3 mo" },
-    { label: "Complete → ship", value: "12.0 d", note: "Rolling 3 mo · On-time ship 70.0%" },
+    { label: "Complete → ship", value: "12.0 d", note: "Rolling 3 mo · On-time ship 70.1%" },
   ],
   cycleLam: [
     { label: "Order → ship", value: "70.8 d", note: "Rolling 3 mo" },
     { label: "Due → ship", value: "-27.0 d", note: "Rolling 3 mo · Early vs due" },
-    { label: "Yards at risk", value: "15,805", note: "Over lead time" },
+    { label: "Yards at risk", value: "37,038", note: "Over lead time" },
     { label: "On-time ship %", value: "72.2%", note: "Rolling 3 mo · 13 of 18 by due date" },
   ],
   movers: {
-    better: "Molded past due 17,100 to 600 (orders now scheduled); zipper on-time 69.1% to 70.0%.",
-    worse: "Lam backlog 6.4 to 6.8 wk (past due 116,024 to 125,289 yd); crossdock open 31 to 34; production log ends 21 Dec (Stale: 12/21/26).",
-    notes: "BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Possible: SO15197/98 vs S-ORD112938/9. Samples not counted: SO15323, SO15324, SO15332, SO15333. Laminate BC 0 + NS 248,696 yd. Crossdock BC 0 + NS 34.",
+    better: "Zipper on-time 70.0% to 70.1% (rolling 3 mo).",
+    worse: "Lam yards at risk 15,805 to 37,038 (at-risk window moved to 1/15: SO15308 2,180 + SO15310 19,053); production log ends 21 Dec (Stale: 12/21/26).",
+    notes: "Christmas Day: order data unchanged. BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Possible: SO15197/98 vs S-ORD112938/9. Samples not counted: SO15323, SO15324, SO15332, SO15333. Laminate BC 0 + NS 248,696 yd. Crossdock BC 0 + NS 34.",
   },
 }
 
