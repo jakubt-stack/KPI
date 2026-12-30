@@ -62,7 +62,7 @@
    11898,
    13229,
    14188,
-   4279
+   8160
   ],
   "zpoh": [
    66.3,
@@ -94,12 +94,12 @@
    59.5,
    68.9,
    80.0,
-   74.7
+   75.7
   ],
   "partial": [
    "12/28 (partial)"
   ],
-  "last_output_day": "2026-12-28",
+  "last_output_day": "2026-12-29",
   "source": "Molding productivity sheet 19GPYaIiu1v15F9NOSCWfy32iLHAbOOHC6a2q2VG5_Xs, tab 'Daily Data' (live read)"
  },
  "totals": {
@@ -265,7 +265,7 @@
    127995,
    144124
   ],
-  "rev_source": "Schedule sheet 1YQLxtTQc738DQOUknT827XJTRdYOEmHZZ4YJpDj7XQ0, tab Totals, block A27:AA40 read through AA; weeks B27:Z27 (25 filled); row 38 'Shipped revenue', row 40 'New orders revenue' (blank before first filled)"
+  "rev_source": "Schedule sheet 1YQLxtTQc738DQOUknT827XJTRdYOEmHZZ4YJpDj7XQ0, tab Totals, weekly block matched by column-A labels {'week': 27, 'open': 28, 'shipped': 38, 'shipped_rev': 39, 'new': 40, 'new_rev': 41}; weeks B27:Z27 (25 filled); revenue rows 'Shipped revenue' and 'New orders revenue' (blank before first filled)"
  },
  "complaints": {
   "months": [
@@ -390,6 +390,6 @@
   ]
  ],
  "subcats_note": "2 pending review",
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "note": "Page-2 chart data (same as PDF/Excel Charts tab). Not rendered by the TV app; TV layout is page 1 only."
 }
