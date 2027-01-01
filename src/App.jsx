@@ -1,17 +1,17 @@
 import React from 'react'
 
 const data = {
-  asOf: '2026-12-31',
+  asOf: '2027-01-01',
   safety: [
     { label: "TRIR", value: "6.1", note: "1 recordable" },
     { label: "Recordables", value: "1", note: "5 Nov finger injury" },
     { label: "Near misses", value: "3", note: "Not in TRIR" },
-    { label: "HiPo", value: "0", note: "YTD" },
+    { label: "HiPo", value: "0", note: "2026" },
   ],
   quality: [
     { label: "Open complaints", value: "9", note: "none closed, none new" },
-    { label: "Oldest open", value: "152 d", sub: "AVG TTC 18.9 d" },
-    { label: "Scrap past week", value: "0.90%", note: "128 of 14,188 · YTD 5,378 · last log 29 Dec" },
+    { label: "Oldest open", value: "153 d", sub: "AVG TTC 18.9 d" },
+    { label: "Scrap past week", value: "0.90%", note: "128 of 14,188 · 2026 total 5,378 · last log 29 Dec" },
     { label: "Avg daily audits", value: "11.3", note: "642 total · 4 failed" },
   ],
   delivery: [
@@ -21,26 +21,26 @@ const data = {
     { label: "Metal backlog", value: "0.1 wk", note: "978 units" },
   ],
   output: [
-    { label: "Overall ZPOH", value: "76.4", note: "10-day" },
+    { label: "Overall ZPOH", value: "76.4", note: "Stale: 12/30/26", stale: true },
     { label: "Molded ZPOH", value: "75.2", note: "Target 90" },
     { label: "Metal/Coil ZPOH", value: "79.8", note: "Target 125" },
-    { label: "10-day actual", value: "3,847", note: "All / day · 63% of 6,075 · target 7,725" },
+    { label: "10-day actual", value: "3,847", note: "Stale: 12/30/26", stale: true },
   ],
   laminate: [
     { label: "Backlog weeks", value: "6.0", note: "115,261 yd late" },
-    { label: "10-day output", value: "3,710", note: "10-day avg" },
+    { label: "10-day output", value: "3,710", note: "Stale: 12/30/26", stale: true },
     { label: "Yards scheduled", value: "232,826", note: "Total 244,532" },
     { label: "Day capacity", value: "3,600", note: "Yards" },
   ],
   raw: [
     { label: "Open orders", value: "35" },
-    { label: "Avg fulfillment", value: "9.5 d", note: "Target 14 d · 90 orders · Rolling 30 d" },
+    { label: "Avg fulfillment", value: "9.6 d", note: "Target 14 d · 85 orders · Rolling 30 d" },
     { label: "Past due orders", value: "0", note: "13 missing ship date" },
     { label: "Past due %", value: "0%", note: "0 of 22 dated" },
   ],
   cycleZip: [
-    { label: "Order → start", value: "60.7 d", note: "Rolling 3 mo" },
-    { label: "Start → complete", value: "17.1 d", note: "Rolling 3 mo" },
+    { label: "Order → start", value: "60.5 d", note: "Rolling 3 mo" },
+    { label: "Start → complete", value: "17.0 d", note: "Rolling 3 mo" },
     { label: "Start → ship", value: "23.4 d", note: "Rolling 3 mo" },
     { label: "Complete → ship", value: "11.4 d", note: "Rolling 3 mo · On-time ship 74.4%" },
   ],
@@ -51,9 +51,9 @@ const data = {
     { label: "On-time ship %", value: "77.8%", note: "Rolling 3 mo · 21 of 27 by due date" },
   ],
   movers: {
-    better: "Raw open orders 39 → 35. Raw avg fulfillment now from NetSuite: 9.5 d (90 orders).",
-    worse: "Zippers on order 121,242 → 121,622 (101 → 103 orders); laminate at risk 17,985 → 18,421 yd. Production to 12/30: ZPOH 76.4, 10-day 3,847/day.",
-    notes: "Kaiser cross-dock zippers (72,000) count only as Raw/crossdock. BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. New SO15358 has a verbal PO. Laminate BC 0 + NS 244,532 yd. Crossdock BC 0 + NS 35.",
+    better: "Zippers Order → start 60.7 → 60.5 d; Start → complete 17.1 → 17.0 d.",
+    worse: "Production log stale since 12/30. Raw avg fulfillment 9.5 → 9.6 d (85 orders). Oldest open complaint 152 → 153 d.",
+    notes: "Kaiser cross-dock zippers (72,000) count only as Raw/crossdock. BC gap: 5 BC orders (3,913) on schedule tabs not in Order Zip Data. No new duplicates. Laminate BC 0 + NS 244,532 yd. Crossdock BC 0 + NS 35.",
   },
 }
 
